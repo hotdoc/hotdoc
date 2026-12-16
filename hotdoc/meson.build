@@ -28,7 +28,7 @@ py.install_sources(
 
 bootstrap_theme = subproject('hotdoc_bootstrap_theme',
     default_options: [
-        'less_include_path=@0@'.format(meson.current_source_dir() / 'less'),
+        'sass_include_path=@0@'.format(meson.current_source_dir() / 'sass'),
         'install=true',
     ]
 )
