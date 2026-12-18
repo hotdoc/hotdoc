@@ -326,7 +326,7 @@ class FlexExtension (Extension):
             cmd = ['flex', '-o', built_scanner_path]
             for s in self.__flex_sources:
                 cmd.append(s)
-            spawn.spawn(cmd, verbose=1)
+            spawn.spawn(cmd)
 
     def build_custom(self):
         if self.__flex_sources:
